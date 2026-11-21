@@ -1,0 +1,15 @@
+{
+  "name": "@jahandco/public-assets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public CDN assets repository for Jah & Co (R2: jahandco-public-assets)",
+  "type": "module",
+  "scripts": {
+    "diff": "node sync-assets.mjs",
+    "push": "node sync-assets.mjs --apply",
+    "pull": "node sync-assets.mjs --pull"
+  },
+  "devDependencies": {
+    "wrangler": "^4.162.0"
+  }
+}

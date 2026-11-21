@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="games-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"></stop><stop offset=".55" stop-color="#fff" stop-opacity="0"></stop></linearGradient><linearGradient id="games-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#97d4b2"></stop><stop offset="1" stop-color="#2d8152"></stop></linearGradient><linearGradient id="games-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e3c3"></stop><stop offset="1" stop-color="#cdb98f"></stop></linearGradient></defs>
+<path d="M32 30H88Q104 30 108 48L114 78Q117 94 102 94Q92 94 86 86L80 78H40L34 86Q28 94 18 94Q3 94 6 78L12 48Q16 30 32 30Z" transform="translate(0 12)" fill="url(#games-b)" opacity=".9"></path>
+<path d="M32 30H88Q104 30 108 48L114 78Q117 94 102 94Q92 94 86 86L80 78H40L34 86Q28 94 18 94Q3 94 6 78L12 48Q16 30 32 30Z" fill="url(#games-a)"></path>
+<path d="M30 56H50M40 46V66" stroke="#fff" stroke-width="9" stroke-linecap="round"></path>
+<circle cx="82" cy="50" r="6.5" fill="#fff"></circle><circle cx="94" cy="62" r="6.5" fill="#fff"></circle>
+<path d="M32 30H88Q104 30 108 48L110 58H10L12 48Q16 30 32 30Z" fill="url(#games-gloss)" opacity=".9"></path></svg>

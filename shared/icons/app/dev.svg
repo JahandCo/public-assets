@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="dev-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"></stop><stop offset=".55" stop-color="#fff" stop-opacity="0"></stop></linearGradient><linearGradient id="dev-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9f7ec8"></stop><stop offset="1" stop-color="#412465"></stop></linearGradient><linearGradient id="dev-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e3c3"></stop><stop offset="1" stop-color="#cdb98f"></stop></linearGradient></defs>
+<rect x="12" y="14" width="96" height="92" rx="26" fill="url(#dev-a)"></rect>
+<path d="M46 44L28 60L46 76" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+<path d="M74 44L92 60L74 76" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".7"></path>
+<path d="M66 40L54 80" stroke="url(#dev-b)" stroke-width="8" stroke-linecap="round"></path>
+<path d="M38 14H82Q108 14 108 40V50H12V40Q12 14 38 14Z" fill="url(#dev-gloss)"></path></svg>

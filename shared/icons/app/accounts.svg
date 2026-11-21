@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="accounts-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"></stop><stop offset=".55" stop-color="#fff" stop-opacity="0"></stop></linearGradient><linearGradient id="accounts-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e3c3"></stop><stop offset="1" stop-color="#cdb98f"></stop></linearGradient><linearGradient id="accounts-b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7d9cc0"></stop><stop offset="1" stop-color="#376396"></stop></linearGradient><linearGradient id="accounts-c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f5f4"></stop><stop offset="1" stop-color="#d8d7d5"></stop></linearGradient></defs>
+<path d="M18 106Q18 70 60 70Q102 70 102 106Q102 112 96 112H24Q18 112 18 106Z" fill="url(#accounts-b)"></path>
+<circle cx="60" cy="38" r="26" fill="url(#accounts-a)"></circle>
+<path d="M34 38A26 26 0 0 1 86 38Z" fill="url(#accounts-gloss)"></path>
+<circle cx="60" cy="86" r="7" fill="url(#accounts-c)"></circle></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="shop-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"></stop><stop offset=".55" stop-color="#fff" stop-opacity="0"></stop></linearGradient><linearGradient id="shop-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eabac1"></stop><stop offset="1" stop-color="#b92e42"></stop></linearGradient><linearGradient id="shop-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e3c3"></stop><stop offset="1" stop-color="#cdb98f"></stop></linearGradient></defs>
+<path d="M40 16Q60 30 80 16L104 28Q110 31 108 38L102 56Q100 62 94 60L86 58V100Q86 108 78 108H42Q34 108 34 100V58L26 60Q20 62 18 56L12 38Q10 31 16 28Z" fill="url(#shop-a)"></path>
+<path d="M40 16Q60 30 80 16L86 19Q60 44 34 19Z" fill="url(#shop-b)"></path>
+<path d="M34 70H86V100Q86 108 78 108H42Q34 108 34 100Z" fill="#fff" opacity=".16"></path>
+<path d="M40 16Q60 30 80 16L104 28Q110 31 108 38L104 48H16L12 38Q10 31 16 28Z" fill="url(#shop-gloss)" opacity=".9"></path></svg>

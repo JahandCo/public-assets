@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="support-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"></stop><stop offset=".55" stop-color="#fff" stop-opacity="0"></stop></linearGradient><linearGradient id="support-a" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#708bf3"></stop><stop offset="1" stop-color="#0726a0"></stop></linearGradient><linearGradient id="support-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e3c3"></stop><stop offset="1" stop-color="#cdb98f"></stop></linearGradient></defs>
+<path d="M44 44H92Q108 44 108 60V76Q108 92 92 92H82L68 106V92H44Q28 92 28 76V60Q28 44 44 44Z" fill="url(#support-b)" opacity=".85"></path>
+<path d="M32 12H80Q98 12 98 30V54Q98 72 80 72H62L44 90V72H32Q14 72 14 54V30Q14 12 32 12Z" fill="url(#support-a)"></path>
+<path d="M42 33Q42 24 56 24Q70 24 70 34Q70 42 58 46V50" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="58" cy="61" r="4.5" fill="#fff"></circle>
+<path d="M32 12H80Q98 12 98 30V38H14V30Q14 12 32 12Z" fill="url(#support-gloss)" opacity=".9"></path></svg>
