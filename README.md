@@ -1,6 +1,6 @@
 # Jah and Co — Public Assets (R2 CDN)
 
-Source directory and staging layout for the `jahandco-public-assets` Cloudflare R2 bucket, served globally at **`https://cdn.jahandco.com`**.
+Source directory and staging layout for the `public-assets` Cloudflare R2 bucket, served globally at **`https://cdn.jahandco.com`**.
 
 ---
 

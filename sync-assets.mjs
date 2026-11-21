@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Sync public assets with the Cloudflare R2 bucket (jahandco-public-assets).
+ * Sync public assets with the Cloudflare R2 bucket (public-assets).
  *
  * Usage:
  *   node sync-assets.mjs           # Dry-run: shows diff (new, changed, synced)

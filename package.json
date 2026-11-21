@@ -2,7 +2,7 @@
   "name": "@jahandco/public-assets",
   "version": "1.0.0",
   "private": true,
-  "description": "Public CDN assets repository for Jah & Co (R2: jahandco-public-assets)",
+  "description": "Public CDN assets repository for Jah & Co (R2: public-assets)",
   "type": "module",
   "packageManager": "pnpm@12.18.0",
   "scripts": {
