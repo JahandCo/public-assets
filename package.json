@@ -4,6 +4,7 @@
   "private": true,
   "description": "Public CDN assets repository for Jah & Co (R2: jahandco-public-assets)",
   "type": "module",
+  "packageManager": "pnpm@12.18.0",
   "scripts": {
     "diff": "node sync-assets.mjs",
     "push": "node sync-assets.mjs --apply",

@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 import https from "node:https";
 import dns from "node:dns";
 
-const BUCKET = "jahandco-public-assets";
+const BUCKET = "public-assets";
 const CDN = "https://cdn.jahandco.com/";
 
 // Ignore metadata, hidden files, and internal project files
