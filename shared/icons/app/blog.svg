@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="blog-lime-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"></stop><stop offset=".55" stop-color="#fff" stop-opacity="0"></stop></linearGradient><linearGradient id="blog-lime-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6dda1"></stop><stop offset="1" stop-color="#88952c"></stop></linearGradient><linearGradient id="blog-lime-c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8eccb"></stop><stop offset="1" stop-color="#d6dda1"></stop></linearGradient></defs>
-<path d="M30 28H98Q108 28 108 38V92Q108 100 100 100H30Z" fill="#b9c46e" opacity=".45"></path>
-<path d="M18 16H86Q96 16 96 26V94Q96 108 82 108H28Q12 108 12 94V22Q12 16 18 16Z" fill="url(#blog-lime-a)"></path>
-<rect x="26" y="30" width="30" height="24" rx="7" fill="url(#blog-lime-c)"></rect>
-<path d="M66 34H84M66 46H80M26 68H84M26 82H84M26 94H62" stroke="#fff" stroke-width="6" stroke-linecap="round"></path>
-<path d="M18 16H86Q96 16 96 26V50H12V22Q12 16 18 16Z" fill="url(#blog-lime-gloss)" opacity=".9"></path></svg>

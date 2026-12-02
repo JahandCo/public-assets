@@ -1,0 +1,60 @@
+name: Sync Assets to Cloudflare R2
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "README.md"
+      - ".gitignore"
+  workflow_dispatch:
+
+env:
+  R2_BUCKET_NAME: public-assets
+
+jobs:
+  sync-r2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync Brand Assets (1-day browser cache, revalidates quickly)
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+        run: |
+          aws s3 sync ./brand s3://${{ env.R2_BUCKET_NAME }}/brand \
+            --endpoint-url https://${{ vars.CF_ACCOUNT_ID }}.r2.cloudflarestorage.com \
+            --cache-control "public, max-age=86400, must-revalidate" \
+            --exclude "*.gitkeep" \
+            --delete
+
+      - name: Sync Files (1-hour browser cache, revalidates quickly)
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+        run: |
+          aws s3 sync ./files s3://${{ env.R2_BUCKET_NAME }}/files \
+            --endpoint-url https://${{ vars.CF_ACCOUNT_ID }}.r2.cloudflarestorage.com \
+            --cache-control "public, max-age=3600, must-revalidate" \
+            --exclude "*.gitkeep" \
+            --delete
+
+      - name: Generate & Upload Live Bucket Manifest
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+        run: |
+          aws s3api list-objects-v2 \
+            --bucket ${{ env.R2_BUCKET_NAME }} \
+            --endpoint-url https://${{ vars.CF_ACCOUNT_ID }}.r2.cloudflarestorage.com \
+            --query 'Contents[?Key!=`manifest.json`].{key: Key, size: Size, updated: LastModified, etag: ETag}' \
+            --output json > manifest.json
+
+          aws s3 cp manifest.json s3://${{ env.R2_BUCKET_NAME }}/manifest.json \
+            --endpoint-url https://${{ vars.CF_ACCOUNT_ID }}.r2.cloudflarestorage.com \
+            --content-type "application/json" \
+            --cache-control "public, max-age=60, must-revalidate"

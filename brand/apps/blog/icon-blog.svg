@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="jo-cover" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFE2A0" />
+      <stop offset=".5" stop-color="#DBA94E" />
+      <stop offset="1" stop-color="#B5782B" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="150" cy="256" rx="87" ry="12" fill="#050C17" opacity=".28" />
+  <path d="M83 52h126c12 0 21 9 21 21v153c0 12-9 21-21 21H83c-9 0-16-7-16-16V68c0-9 7-16 16-16Z" fill="#80551F" />
+  <path d="M88 57h121c10 0 17 7 17 17v150c0 10-7 17-17 17H88c-7 0-13-6-13-13V70c0-7 6-13 13-13Z" fill="#FFF0CC" />
+  <path d="M77 66h126c10 0 18 8 18 18v139c0 10-8 18-18 18H77c-8 0-14-6-14-14V80c0-8 6-14 14-14Z" fill="#E9C780" />
+  <rect x="67" y="51" width="145" height="184" rx="16" fill="url(#jo-cover)" />
+  <path d="M83 51h17v184H83c-9 0-16-7-16-16V67c0-9 7-16 16-16Z" fill="#B17B34" />
+  <path d="M102 53v180" stroke="#FFE8AF" stroke-width="2" opacity=".58" />
+  <rect x="114" y="72" width="80" height="141" rx="8" fill="none" stroke="#FFE7B1" stroke-width="2" opacity=".75" />
+  <text x="164" y="149" text-anchor="middle" fill="#FFF0C7" font-family="Outfit Variable, Outfit, sans-serif" font-size="27" font-weight="800" letter-spacing="-2">JC</text>
+  <path d="M139 179h50M148 188h32" stroke="#FCE5B0" stroke-width="3" stroke-linecap="round" opacity=".85" />
+  <path d="M183 54v53l-9-8-9 8V54Z" fill="#78552F" />
+  <path d="M182 54v44l-8-7-8 7V54Z" fill="#F8D590" />
+  <path d="M74 221c2 7 7 10 15 10h113" fill="none" stroke="#FFE8B9" stroke-width="2" opacity=".7" />
+</svg>

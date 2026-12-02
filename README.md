@@ -8,29 +8,19 @@ Source directory and staging layout for the `public-assets` Cloudflare R2 bucket
 
 ```text
 public-assets-prod/
-├── shared/                             # Assets used across multiple sites & services
-│   ├── brand/
-│   │   ├── logos/
-│   │   │   ├── monogram/               # Channel-specific & default monogram marks (.svg, .png)
-│   │   │   └── wordmarks/              # Full, compact, dark, and platinum marks (.svg, .png)
-│   │   ├── social/                     # Default OpenGraph and Twitter social share images
-│   │   └── typography/                 # Self-hosted brand web fonts (.woff2)
-│   ├── favicons/                       # Global fallback favicon bundle (ico, svg, 96px, 180px)
-│   └── icons/
-│       ├── outline/                    # Universal UI stroke icons
-│       ├── app/                       # Suite site-selection icons (accounts, shop, dev, etc.)
-│       └── solid/                      # Universal UI solid icons
-│
-├── apps/                               # Strictly app-specific assets
-│   ├── accounts/                       # accounts.jahandco.com
-│   ├── admin/                          # admin.jahandco.com
-│   ├── blog/                           # blog.jahandco.com
-│   ├── developer/                      # developer.jahandco.com
-│   ├── home/                           # jahandco.com (landing & overview)
-│   ├── hub/                            # jahandco.com/hub
-│   ├── play/                           # play.jahandco.com
-│   ├── shop/                           # shop.jahandco.com (lookbooks, product media)
-│   └── support/                        # support.jahandco.com
+├── brand/
+│   ├── logos/
+│   │   ├── lettermarks/                # Default, dark, and favicon JC lettermarks (.svg, .png)
+│   │   └── wordmarks/                  # Compact default and dark marks (.svg, .png)
+│   └── apps/                           # App-specific brand assets
+│       ├── accounts/                   # accounts.jahandco.com (favicons/, icon-accounts.svg)
+│       ├── admin/                      # admin.jahandco.com (favicons/, icon-admin.svg)
+│       ├── blog/                       # blog.jahandco.com (favicons/, icon-blog.svg)
+│       ├── developer/                  # developer.jahandco.com (favicons/, icon-dev.svg)
+│       ├── home/                       # jahandco.com (favicons/, icon-home.svg)
+│       ├── play/                       # play.jahandco.com (banners/, favicons/, icon-play.svg)
+│       ├── shop/                       # shop.jahandco.com (favicons/, icon-shop.svg)
+│       └── support/                    # support.jahandco.com (favicons/, icon-support.svg)
 │
 ├── packages/                           # Bundles, libraries, release artifacts, plugins
 │   └── @jahandco/                      # Scoped packages and public distribution archives
@@ -50,10 +40,11 @@ public-assets-prod/
 
 ### 2. URL Mapping
 Paths in this directory map 1:1 to public URLs on `cdn.jahandco.com`:
-* **Shared logo:** `https://cdn.jahandco.com/shared/brand/logos/wordmarks/wordmark-platinum.svg`
-* **Site icon:** `https://cdn.jahandco.com/shared/icons/site/play.svg`
-* **App favicon:** `https://cdn.jahandco.com/apps/shop/favicons/favicon.ico`
-* **Public document:** `https://cdn.jahandco.com/files/docs/terms.md`
+* **Shared wordmark:** `https://cdn.jahandco.com/brand/logos/wordmarks/wordmark-compact-default.svg`
+* **Shared lettermark:** `https://cdn.jahandco.com/brand/logos/lettermarks/lettermark-default.svg`
+* **Site icon:** `https://cdn.jahandco.com/brand/apps/play/icon-play.svg`
+* **App favicon:** `https://cdn.jahandco.com/brand/apps/shop/favicons/favicon.ico`
+* **Public document:** `https://cdn.jahandco.com/files/docs/terms-of-service.md`
 
 ### 3. Caching Strategy
 | Category | File Types / Patterns | Cache-Control Header |

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="su-bubble" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B8E7DB" />
+      <stop offset=".54" stop-color="#8BC6BA" />
+      <stop offset="1" stop-color="#56A99D" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="151" cy="256" rx="89" ry="12" fill="#040D19" opacity=".28" />
+  <path d="M74 62h150c22 0 40 18 40 40v87c0 22-18 40-40 40h-70l-47 34v-34H74c-22 0-40-18-40-40v-87c0-22 18-40 40-40Z" fill="#3E847F" transform="translate(4 5)" />
+  <path d="M74 56h150c22 0 40 18 40 40v87c0 22-18 40-40 40h-70l-47 34v-34H74c-22 0-40-18-40-40V96c0-22 18-40 40-40Z" fill="url(#su-bubble)" />
+  <path d="M74 56h150c22 0 40 18 40 40v24c-55-30-139-31-230 7V96c0-22 18-40 40-40Z" fill="#D4F3E8" opacity=".27" />
+  <path d="M70 75h156c12 0 21 9 21 21v87c0 12-9 21-21 21h-78l-25 19v-19H70c-12 0-21-9-21-21V96c0-12 9-21 21-21Z" fill="none" stroke="#E0FFF3" stroke-width="2" opacity=".47" />
+  <g transform="translate(-9 0)">
+    <path d="M127 119c2-19 17-31 38-31 23 0 40 14 40 35 0 16-9 24-22 32-9 6-12 10-12 19h-27c0-18 5-27 20-37 8-5 12-8 12-14 0-6-5-10-12-10-8 0-13 5-14 13Z" fill="#346F6C" opacity=".34" transform="translate(2 4)" />
+    <path d="M127 119c2-19 17-31 38-31 23 0 40 14 40 35 0 16-9 24-22 32-9 6-12 10-12 19h-27c0-18 5-27 20-37 8-5 12-8 12-14 0-6-5-10-12-10-8 0-13 5-14 13Z" fill="#F1FFF8" />
+    <circle cx="157.5" cy="188" r="14" fill="#F1FFF8" />
+  </g>
+</svg>
